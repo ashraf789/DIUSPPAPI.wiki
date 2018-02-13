@@ -1,4 +1,4 @@
-## DIUSPP API Documentation (Beta) `Version v1.0`
+
 ###### API hosted site: https://lazycoderbd.000webhostapp.com/
 
 **API key**
